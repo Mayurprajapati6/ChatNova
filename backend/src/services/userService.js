@@ -2,8 +2,8 @@ import bcrypt from 'bcrypt';
 import { StatusCodes } from "http-status-codes";
 
 import userRepository from "../repository/userRepository.js";
-import { createJWT } from '../utils/common/authUtil.js';
-import ClientError from '../utils/errors/client.js';
+import { createJWT } from '../utils/common/authUtils.js';
+import ClientError from '../utils/errors/clientError.js';
 import ValidationError from "../utils/errors/validationError.js";
 
 export const signUpService = async (data) => {
